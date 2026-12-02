@@ -1862,7 +1862,6 @@ bana	把那
 banc	把尿
 bani	把你
 banj	巴南
-banm	八年
 bann	把您
 bans	把弄
 banv	把女
@@ -2515,7 +2514,6 @@ bdba	不得不爱
 bdbd	半懂不懂
 bdbf	不得不服
 bdbk	不得不看
-bdbk	百度百科
 bdbl	宝刀不老
 bdbl	不得不来
 bdbm	表弟表妹
@@ -2527,13 +2525,11 @@ bdbu	不得不说
 bdbv	不当不正
 bdbx	不大不小
 bdby	百读不厌
-bdcd	百度词典
 bdcp	本地磁盘
 bddf	别的地方
 bddj	不单单
 bddl	不懂道理
 bddm	不动点
-bddt	百度地图
 bddu	不单单是
 bddu	遍地都是
 bddx	别的东西
@@ -2552,7 +2548,6 @@ bdfi	不定方程
 bdfu	表达方式
 bdfv	不断发展
 bdfw	本地服务
-bdfy	百度翻译
 bdgj	不断改进
 bdgj	不懂规矩
 bdgu	不断改善
@@ -2587,7 +2582,6 @@ bdkj	八度空间
 bdkn	不大可能
 bdkn	鞭打快牛
 bdkt	北达科他
-bdkv	百度快照
 bdky	不打诳语
 bdl	不得了
 bdl	背地里
@@ -2635,12 +2629,9 @@ bdsi	被打死
 bdsm	病毒扫描
 bdso	变电所
 bdsr	不打算
-bdss	百度搜索
 bdt	半导体
 bdtb	不对头
-bdtb	百度贴吧
 bdtg	不断提高
-bdtg	百度推广
 bdth	半岛铁盒
 bdti	半导体
 bdti	拔得头筹
@@ -2651,7 +2642,6 @@ bdu	表达式
 bduh	笔底生花
 bdui	表达式
 bdum	别的什么
-bdup	百度视频
 bduq	别的事情
 bdur	不断深入
 bdus	不动声色
@@ -2660,7 +2650,6 @@ bduy	不得少于
 bdv	变电站
 bdvb	兵多者败
 bdvd	不懂装懂
-bdvd	百度知道
 bdvf	别当真
 bdvj	变电站
 bdvp	白底照片
@@ -2668,10 +2657,8 @@ bdw	不倒翁
 bdw	本单位
 bdwg	不倒翁
 bdwj	本地文件
-bdwk	百度文库
 bdwl	宝刀未老
 bdwl	不得无礼
-bdwp	百度网盘
 bdwu	不断完善
 bdwz	本单位
 bdxh	博大胸怀
@@ -2687,13 +2674,11 @@ bdyi	白带异常
 bdyk	不但要
 bdyl	不得要领
 bdyl	弊大于利
-bdyp	百度云盘
 bdys	别的意思
 bdyu	不等于
 bdyv	步调一致
 bdyw	不得有误
 bdyw	不得延误
-bdyx	百度一下
 bdyx	不断涌现
 bdyy	不答应
 bdyy	棒打鸳鸯
@@ -6003,6 +5988,7 @@ blnm	拜年
 blnm	百念
 blno	百诺
 blns	摆弄
+blou	白鸥
 blpc	白嫖
 blph	白胖
 blpi	白皮
@@ -6030,7 +6016,6 @@ blqq	保龄球
 blqr	壁立千仞
 blqr	败犬
 blqu	博览群书
-blqu	白区
 blqx	不良情绪
 blqx	白切
 blqx	暴力倾向
@@ -11998,7 +11983,6 @@ cjxx	残血
 cjxx	残屑
 cjxx	参加学习
 cjxy	刺激性
-cjxy	财经学院
 cjyb	残友
 cjye	参谒
 cjyh	残阳
@@ -16684,13 +16668,11 @@ dhkm	大会开幕
 dhks	当空
 dhkv	党魁
 dhl	打呼噜
-dhl	德黑兰
 dhld	当量
 dhle	当了
 dhle	挡了
 dhlg	东海龙宫
 dhlh	当啷
-dhlj	德黑兰
 dhll	大汗淋漓
 dhll	带回来
 dhll	都回来了
@@ -17287,6 +17269,7 @@ dip	禘
 dipg	多重曝光
 dipi	地皮
 dipi	地痞
+dipi	地僻
 dipj	地盘
 dipj	底盘
 dipl	底牌
@@ -19116,7 +19099,6 @@ dlxx	代写
 dlxx	带些
 dlxy	独立性
 dlxy	代行
-dlxy	独立学院
 dlxy	独立宣言
 dly	诒
 dlyb	带有
@@ -22958,7 +22940,6 @@ dykn	都有可能
 dykp	啶
 dyks	叮
 dyku	弹药库
-dyku	抖音快手
 dykw	大有可为
 dyl	町
 dylb	顶楼
@@ -23456,10 +23437,8 @@ ebx	二不休
 ebxq	二不休
 ebyh	耳鼻咽喉
 ebys	而不用
-ebyv	二步验证
 ec	耳侧
 ec	恩赐
-ecbm	二次编码
 ecfh	二次方
 ecfi	二次方程
 ecmm	耳聪目明
@@ -29817,6 +29796,7 @@ fzrh	非让
 fzrj	斐然
 fzrj	怫然
 fzrj	废然
+fzrk	肥饶
 fzru	飞入
 fzs	榧
 fzsa	榧
@@ -31788,7 +31768,6 @@ ggpm	感光片
 ggpo	更破
 ggpp	公公婆婆
 ggpy	高高飘扬
-ggpy	谷歌拼音
 ggpz	更配
 ggq	鲠
 ggqd	更强
@@ -32348,7 +32327,6 @@ giwx	构成威胁
 gix	工程学
 gixm	工程项目
 gixt	工程学
-gixy	工程学院
 giy	观察员
 giyi	高出一筹
 giyj	构成要件
@@ -32766,6 +32744,7 @@ gjss	干松
 gjsu	甘肃
 gjsu	肝素
 gjsu	国际赛事
+gjsv	干碎
 gjsv	擀碎
 gjsz	关键所在
 gjt	竿
@@ -36116,6 +36095,7 @@ gury	高手如云
 gus	贾
 gus	梏
 gus	酤
+guse	鼓瑟
 guse	固涩
 gusg	酤
 gusk	姑嫂
@@ -36239,7 +36219,6 @@ guxx	骨血
 guxx	古圣先贤
 guxy	孤星
 guxy	观赏性
-guxy	工商学院
 guxy	孤行
 guy	雇
 guy	诂
@@ -38264,7 +38243,6 @@ hdck	荒草
 hdcl	喝倒彩
 hdcp	荒村
 hdcu	慌促
-hdcu	灰度测试
 hdda	横刀夺爱
 hddb	黄豆
 hddd	豁达大度
@@ -43244,6 +43222,7 @@ hsye	红叶
 hsye	鸿业
 hsye	宏业
 hsyh	弘扬
+hsyi	弘毅
 hsyi	红衣
 hsyi	宏毅
 hsyj	红颜
@@ -43709,7 +43688,6 @@ hum	鹘
 hum	岵
 huma	互骂
 huma	胡麻
-huma	虎码
 huma	胡马
 humc	护苗
 humd	岵
@@ -53979,7 +53957,6 @@ jdlx	经典力学
 jdly	将领
 jdly	既得利益
 jdly	江陵
-jdmb	蒋某
 jdmb	既定目标
 jdmd	加德满都
 jdmf	江门
@@ -54191,7 +54168,6 @@ jdxx	坚定信心
 jdxy	阶段性
 jdxy	决定性
 jdxy	弶
-jdxy	机电学院
 jdxy	进德修业
 jdxz	精雕细琢
 jdy	讲
@@ -64916,7 +64892,6 @@ kgys	客观因素
 kgyu	开棺验尸
 kgyx	开国元勋
 kgyy	客观原因
-kgyy	酷狗音乐
 kgzd	开高走低
 kgzi	嗑瓜子
 kgzw	狂歌醉舞
@@ -66984,7 +66959,6 @@ kudr	库缎
 kudt	矻
 kudu	苦读
 kudu	苦度
-kudy	快手抖音
 kudy	苦丁
 kue	朏
 kueb	朏
@@ -67681,13 +67655,11 @@ kxwg	口血未干
 kxwx	科学文献
 kxx	可行性
 kxxy	可行性
-kxy	科学院
 kxyi	空喜一场
 kxyj	科学研究
 kxyj	科学依据
 kxyk	开心一刻
 kxyq	科学仪器
-kxyr	科学院
 kxzd	康熙字典
 kxzk	开小灶
 ky	快
@@ -67978,7 +67950,6 @@ kzvc	可造之才
 kzvd	可曾知道
 kzww	枯燥无味
 kzxd	筷子兄弟
-kzxy	孔子学院
 kzye	抠字眼儿
 kzyj	看走眼
 kzyj	抠字眼
@@ -69746,7 +69717,6 @@ lgxu	论功行赏
 lgxu	六个小时
 lgxu	两个小时
 lgxx	冷血
-lgxy	理工学院
 lgxy	劣根性
 lgxy	留个心眼
 lgya	冷轧
@@ -69853,7 +69823,6 @@ lhhs	乱哄哄
 lhhw	浪花
 lhi	浪
 lhid	狼疮
-lhih	狼厂
 lhik	浪潮
 lhil	灵活处理
 lhiq	炉火纯青
@@ -72894,6 +72863,7 @@ lomm	落棉
 lomo	落寞
 lomu	落幕
 lomu	螺母
+lomu	落木
 lomz	洛美
 lonj	落难
 lonv	裸女
@@ -77656,7 +77626,6 @@ mgvv	猛追
 mgvv	目光灼灼
 mgvw	猛抓
 mgvx	没个正形
-mgvy	美国之音
 mgvy	民革中央
 mgwa	萌娃
 mgwf	蒙文
@@ -77706,7 +77675,6 @@ mgyu	莫过于
 mgyu	蒙语
 mgyv	魔高一丈
 mgyy	梦影
-mgyy	咪咕音乐
 mgz	命根子
 mgza	猛砸
 mgzb	猛揍
@@ -78705,7 +78673,6 @@ mkhz	猫哭耗子
 mki	泖
 mkia	毛茶
 mkig	冒称
-mkih	猫厂
 mkih	冒场
 mkii	猫吃
 mkil	没看出来
@@ -79715,7 +79682,6 @@ mnbf	民本
 mnbj	民办
 mnbk	民报
 mnbk	萌娘百科
-mnbm	民变
 mnby	民兵
 mnbz	闽北
 mncl	闽菜
@@ -81164,7 +81130,6 @@ muxw	木匣
 muxx	木屑
 muxx	木鞋
 muxy	木星
-muxy	美术学院
 muxy	母性
 muy	亩
 muya	母鸭
@@ -82638,7 +82603,6 @@ mzxw	没下
 mzxx	没写
 mzxx	美协
 mzxx	煤屑
-mzxy	民族学院
 mzxy	每行
 mzy	糜
 mzya	没呀
@@ -88287,7 +88251,7 @@ piax	芘
 pib	陂
 pib	陴
 pibh	陂
-pibi	疲敝
+pibi	疲弊
 pibj	皮瓣
 pibj	批办
 pibk	皮包
@@ -90979,7 +90943,6 @@ pyjg	蚲
 pyjh	朋友聚会
 pyjh	泼油救火
 pyji	评级
-pyjj	拼音加加
 pyjm	评鉴
 pyjm	评荐
 pyjn	排忧解难
@@ -93571,7 +93534,6 @@ qjmy	强奸民意
 qjnm	前几年
 qjnm	千金难买
 qjnn	请教您
-qjnn	奇迹暖暖
 qjnq	千金难求
 qjny	清洁能源
 qjp	全键盘
@@ -95347,7 +95309,6 @@ qqyt	秋月
 qqyu	秋雨
 qqyu	求雨
 qqyy	秋英
-qqyy	千千音乐
 qqzb	求全责备
 qqzi	求子
 qqzk	球藻
@@ -99496,7 +99457,6 @@ rjjd	儒家经典
 rjjh	人机交互
 rjji	染疾
 rjjm	人机界面
-rjjm	软件界面
 rjjm	蚺
 rjjn	燃尽
 rjju	燃具
@@ -99582,7 +99542,6 @@ rjxj	人间仙境
 rjxm	日界线
 rjxt	人机系统
 rjxu	儒家学说
-rjxy	软件学院
 rjxz	软件下载
 rjyb	燃油
 rjyb	染有
@@ -99592,7 +99551,6 @@ rjyh	人间烟火
 rjyh	日精月华
 rjyj	日就月将
 rjyl	日积月累
-rjyr	软件园
 rjyv	人皆有之
 rjze	然则
 rjzx	如箭在弦
@@ -101144,6 +101102,7 @@ rwtp	人物图片
 rwuh	人文社会
 rwvx	人亡政息
 rwvy	人文主义
+rwwb	燃舞五笔
 rwwr	人无完人
 rwwu	润物无声
 rwwy	人无我有
@@ -101156,6 +101115,7 @@ rwyq	人微言轻
 rwyr	人外有人
 rwys	人为因素
 rwyt	融为一体
+rwyx	燃舞音形
 rwzi	绕弯子
 rwzp	入围作品
 rx	热线
@@ -101961,7 +101921,6 @@ sgga	僧伽
 sggr	僧官
 sgjc	撒个娇
 sgjd	随高就低
-sgji	四个坚持
 sgjk	三跪九叩
 sgjq	四国军棋
 sgjq	三公九卿
@@ -101981,7 +101940,6 @@ sgmx	三个面向
 sgni	僧尼
 sgpi	算个屁
 sgpk	僧袍
-sgpy	搜狗拼音
 sgqx	僧伽
 sgqx	三管齐下
 sgrf	僧人
@@ -101996,7 +101954,6 @@ sgvi	三国志
 sgvs	僧众
 sgvs	三个钟
 sgw	僧
-sgwb	搜狗五笔
 sgwh	僧王
 sgwi	三纲五常
 sgwm	三个文明
@@ -102004,7 +101961,6 @@ sgwr	四顾无人
 sgwu	僧
 sgxq	三个星期
 sgxu	三个小时
-sgxu	四个小时
 sgyr	僧院
 sgyt	三个月
 sgyt	四个月
@@ -102894,7 +102850,6 @@ sjhk	三好
 sjhk	三号
 sjhl	三孩
 sjhl	三害
-sjhm	四角号码
 sjho	散伙
 sjhr	三环
 sjht	四季海棠
@@ -103028,7 +102983,6 @@ sjph	酸碱平衡
 sjpi	三批
 sjpi	三匹
 sjpj	三盘
-sjpl	三排
 sjpm	三篇
 sjpm	三片
 sjpn	三品
@@ -105017,7 +104971,6 @@ svmo	碎末
 svmq	岁
 svmu	岁暮
 svmz	虽没
-svmz	苏州码子
 svn	尿
 svng	虽能
 svni	随你
@@ -105185,7 +105138,6 @@ swmj	思维敏捷
 swmm	素未谋面
 swmu	思维模式
 swmx	三维模型
-swni	丝袜奶茶
 swnl	思维能力
 swnm	三五年
 swnm	四五年
@@ -106628,7 +106580,6 @@ tdxl	同等学力
 tdxm	铁道线
 tdxw	天底下
 tdxx	特大喜讯
-tdxy	铁道学院
 tdxz	团队协作
 tdy	土地爷
 tdyc	天妒英才
@@ -115147,7 +115098,6 @@ ufxw	身下
 ufxx	师范学校
 ufxx	申谢
 ufxy	身形
-ufxy	师范学院
 ufxy	神性
 ufy	谌
 ufy	诜
@@ -115880,7 +115830,6 @@ uhdu	商都
 uhdv	商队
 uhdv	商兑
 uhdv	参横斗转
-uhdw	社会地位
 uhdx	上海大学
 uhdy	商定
 uhdy	疏忽大意
@@ -119473,7 +119422,6 @@ upui	顺势
 upui	瞬时
 upup	顺顺
 upuv	顺水
-upux	双拼双形
 upve	顺着
 upvi	顺治
 upvi	顺致
@@ -119628,7 +119576,6 @@ uqxd	上情下达
 uqxm	双曲线
 uqxq	失去兴趣
 uqxt	声气相通
-uqxy	社区学院
 uqxy	授权协议
 uqyh	生前友好
 uqyu	升旗仪式
@@ -121621,7 +121568,6 @@ uxxt	双星系统
 uxxx	上行下效
 uxxy	时效性
 uxxz	双向选择
-uxy	商学院
 uxy	受限于
 uxye	耍心眼儿
 uxyh	水性杨花
@@ -121633,7 +121579,6 @@ uxyl	升学压力
 uxym	赏心悦目
 uxym	刷新页面
 uxym	爽心悦目
-uxyr	商学院
 uxyr	失信于人
 uxyu	受限于
 uxyv	上下一致
@@ -130053,6 +129998,7 @@ vuyi	逐一
 vuyi	助益
 vuyi	竹椅
 vuyj	主演
+vuyj	朱颜
 vuyj	驻颜
 vuyk	主要
 vuyn	注音
@@ -130264,7 +130210,6 @@ vvll	追来
 vvll	政治力量
 vvlo	坠落
 vvlq	赘瘤
-vvlu	智者乐水
 vvlu	政治历史
 vvlx	政治路线
 vvly	壮志凌云
@@ -130445,7 +130390,6 @@ vvyr	指战员
 vvyt	追月
 vvyu	主治医师
 vvyu	主治医生
-vvyu	智者乐水
 vvyu	重重有赏
 vvyx	政治野心
 vvyx	置之一笑
@@ -131068,7 +131012,6 @@ vyxu	职业选手
 vyxw	睁眼瞎
 vyxx	职业学校
 vyxy	重要性
-vyxy	职业学院
 vyxy	这也行
 vyxz	睁眼瞎子
 vyy	着眼于
@@ -131359,7 +131302,6 @@ wbgv	完璧归赵
 wbgz	王八羔子
 wbhj	外部环境
 wbhv	我不会
-wbhw	五笔画
 wbi	完不成
 wbig	完不成
 wbih	微博超话
@@ -131368,7 +131310,6 @@ wbir	未被承认
 wbiv	无比沉重
 wbjd	我不记得
 wbjd	文不加点
-wbjj	五笔加加
 wbjy	我不介意
 wbki	微不可察
 wbkn	我不可能
@@ -131385,7 +131326,6 @@ wbmd	外部矛盾
 wbmm	温补命门
 wbmy	我不满意
 wbnq	五百年前
-wbpy	五笔拼音
 wbqi	我不清楚
 wbqi	玩不起
 wbqj	稳步前进
@@ -131444,7 +131384,6 @@ wbzi	歪脖子
 wbzi	五倍子虫
 wbzj	无病自灸
 wbzv	稳步增长
-wbzx	五笔字型
 wc	晚餐
 wc	为此
 wcbf	五彩缤纷
@@ -131589,7 +131528,6 @@ wdxg	万道霞光
 wdxm	味道鲜美
 wdxt	无定形碳
 wdxy	稳定性
-wdxy	舞蹈学院
 wdyk	外地游客
 wdym	问道于盲
 wdyo	无独有偶
@@ -133195,7 +133133,6 @@ wjxx	晚些
 wjxx	婉谢
 wjxy	玩性
 wjxy	万幸
-wjxy	外交学院
 wjxy	完形
 wjxy	玩兴
 wjy	弯
@@ -133476,7 +133413,6 @@ wllu	外路
 wllu	歪路
 wllu	物理老师
 wlm	崴
-wlma	无理码
 wlma	外码
 wlmd	崴
 wlmg	外蒙
@@ -133764,7 +133700,6 @@ wmku	我们开始
 wmky	我们可以
 wml	误码率
 wmlg	我们两个
-wmli	无码流出
 wmll	我迷路了
 wmlm	文明礼貌
 wmlu	我们老师
@@ -133829,7 +133764,6 @@ wmvw	无冕之王
 wmvx	我们这些
 wmvy	完美主义
 wmvy	唯美主义
-wmwb	王码五笔
 wmwc	完美无疵
 wmwf	无名无份
 wmwg	玩没玩过
@@ -134450,7 +134384,6 @@ wrnd	无人能敌
 wrng	外柔内刚
 wrnj	无人能及
 wrnm	我日你妈
-wrpy	微软拼音
 wrqk	污染情况
 wrqr	文如其人
 wrqt	误入歧途
@@ -134892,6 +134825,7 @@ wuhk	晚上好
 wuhl	无害
 wuhl	乌海
 wuho	无货
+wuho	无惑
 wuho	武火
 wuhp	武魂
 wuhp	五荤
@@ -136072,7 +136006,6 @@ wyxu	未予显示
 wyxw	问一下
 wyxw	网易新闻
 wyxw	闻一下
-wyxy	外语学院
 wyy	乌泱泱
 wyy	无意义
 wyyb	无以言表
@@ -136634,6 +136567,7 @@ wznn	为您
 wznq	为牛
 wzns	味浓
 wznt	尾
+wznu	威怒
 wznu	为奴
 wznw	惟
 wzny	威宁
@@ -136815,6 +136749,7 @@ wzve	违者
 wzve	为这
 wzve	为着
 wzvf	威震
+wzvf	威振
 wzvf	圩镇
 wzvg	为正
 wzvg	伪证
@@ -137372,7 +137307,6 @@ xchb	小猴
 xchd	小黄
 xche	小河
 xche	小何
-xche	小鹤
 xche	小盒
 xche	萧何
 xchg	下次还敢
@@ -138995,7 +138929,6 @@ xggm	小国寡民
 xggr	下岗工人
 xggu	膝盖骨
 xghg	香港回归
-xghg	性感荷官
 xghh	效果很好
 xghk	小括号
 xghs	先公后私
@@ -139134,7 +139067,6 @@ xhff	新婚夫妇
 xhff	雪花纷飞
 xhfj	下回分解
 xhfu	喜获丰收
-xhfy	小鹤飞扬
 xhg	雪花膏
 xhgk	雪花膏
 xhgm	辛亥革命
@@ -139218,7 +139150,6 @@ xhul	心狠手辣
 xhul	心黑手辣
 xhum	喜欢什么
 xhum	想喝什么
-xhup	小鹤双拼
 xhuu	闲话少说
 xhuu	小红书
 xhux	先后顺序
@@ -139267,7 +139198,6 @@ xhyu	烜赫一时
 xhyv	虚晃一招
 xhyv	心回意转
 xhyx	相互影响
-xhyx	小鹤音形
 xhyy	协和医院
 xhz	小孩子
 xhz	小伙子
@@ -140330,7 +140260,6 @@ xjxl	乡间小路
 xjxu	相机行事
 xjxy	先进性
 xjxy	戏剧性
-xjxy	戏剧学院
 xjy	新纪元
 xjyd	心旌摇荡
 xjyh	新建用户
@@ -144911,7 +144840,6 @@ xwxw	想问下
 xwxx	下泄
 xwxx	瞎写
 xwxy	下行
-xwxy	新闻学院
 xwya	下压
 xwya	下呀
 xwyb	下游
@@ -146035,12 +145963,10 @@ xyny	兴宁
 xynz	行内
 xyo	煋
 xyoj	煋
-xyp	学院派
 xyph	形旁
 xypi	性癖
 xypi	醒脾
 xypj	星盘
-xypl	学院派
 xypm	行骗
 xypn	行频
 xypn	行聘
@@ -149808,9 +149734,10 @@ yibl	一百
 yibl	衣摆
 yibm	一边
 yibm	以便
+yibm	易变
+yibm	异变
 yibm	一遍
 yibm	一变
-yibm	易变
 yibn	宜宾
 yibo	一波
 yibo	衣钵
@@ -156978,7 +156905,6 @@ yuxx	浴血
 yuxx	以身相许
 yuxx	雨鞋
 yuxy	艺术性
-yuxy	艺术学院
 yuxy	余兴
 yuy	语
 yuy	育
@@ -157671,7 +157597,6 @@ yxlv	一笑了之
 yxlx	一系列
 yxlx	研学旅行
 yxly	一心两用
-yxma	音形码
 yxmf	英雄模范
 yxml	英雄末路
 yxmm	隐姓埋名
@@ -157781,7 +157706,6 @@ yxxw	一线希望
 yxxw	一下下
 yxxx	异性相吸
 yxxy	有效性
-yxy	医学院
 yxya	亚细亚
 yxyd	一心一德
 yxyh	有先有后
@@ -157790,7 +157714,6 @@ yxyi	隐性遗传
 yxyj	隐形眼镜
 yxyk	又羞又愧
 yxyq	越想越气
-yxyr	医学院
 yxyr	有血有肉
 yxys	烟消云散
 yxys	影响因素
@@ -158554,7 +158477,6 @@ yyxx	玉殒香消
 yyxy	优越性
 yyxy	影星
 yyxy	硬性
-yyxy	音乐学院
 yyxy	牙牙学语
 yyxy	欲扬先抑
 yyy	赢
@@ -160588,7 +160510,6 @@ zjjq	咱就
 zjjt	最近几天
 zjju	暂居
 zjjw	咱家
-zjjx	在京举行
 zjjx	暂借
 zjjy	总结经验
 zjk	咱
@@ -163277,7 +163198,6 @@ zxap	自行安排
 zxb	最新版
 zxbb	最新版本
 zxbd	最新报道
-zxbd	自行百度
 zxbf	暂行办法
 zxbg	贼心不改
 zxbj	最新版
